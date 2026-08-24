@@ -74,6 +74,3 @@
 
 
 
-## Github Stats
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?style=for-the-badge&username=aNeptuno&layout=compact&theme=dark&locale=en)](https://github.com/anuraghazra/github-readme-stats)
-
