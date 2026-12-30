@@ -7,7 +7,7 @@
   <a href="mailto:iriarte.alex77@gmail.com">Email</a>
 </p>
 
-Full-stack engineer specialized in Angular and TypeScript, with backend experience in Go, Java / Spring Boot and Node.js, and cross-platform mobile development with Ionic and Capacitor. Focused on clean architecture, maintainable code and AI-assisted development.
+Full-stack engineer specialized in Angular and TypeScript, with backend experience in Go, Java / Spring Boot and Node.js, and cross-platform mobile development with Ionic and Capacitor. Focused on clean architecture, maintainable code.
 
 Currently at [Gamers.Online](https://gamers.online/).
 
