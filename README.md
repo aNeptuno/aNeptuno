@@ -1,4 +1,4 @@
-<h1 align="center">Alex Diban Iriarte</h1>
+<h1 align="center">Alex N. Diban Iriarte</h1>
 
 <p align="center"><b>Full-Stack Engineer · Angular, TypeScript, Go</b></p>
 
