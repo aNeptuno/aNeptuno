@@ -1,76 +1,61 @@
 <h1 align="center">Alex Diban Iriarte</h1>
 
-<h2 align="center">Full-Stack & Mobile Developer 👨‍💻</h2>
+<p align="center"><b>Full-Stack Engineer · Angular, TypeScript, Go</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/alex-n-diban-iriarte-a24223228/">
-	  <img src="https://img.shields.io/badge/-LinkedIn-2975FE?style=for-the-badge&logo=LinkedIn&logoColor=2975FE&labelColor=black" alt="LinkedIn" title="Visit my LinkedIn" height="30"></a>
-   <a href="https://github.com/aNeptuno?tab=followers">
-	  <img src="https://img.shields.io/badge/-Github-777BB4?style=for-the-badge&logo=github&logoColor=777BB4&labelColor=black" alt="Followers" title="Follow me on Github" height="30"></a>
-  <a href="mailto:iriarte.alex77@gmail.com">
-	  <img src="https://img.shields.io/badge/-Gmail-A8B9CC?style=for-the-badge&logo=gmail&logoColor=A8B9CC&labelColor=black" alt="Contact me" title="Contact me" height="30"></a>
+  <a href="https://www.linkedin.com/in/alex-neptuno-d-a24223228/">LinkedIn</a> ·
+  <a href="mailto:iriarte.alex77@gmail.com">Email</a>
 </p>
 
-<p align="center">
-  Full-Stack & Mobile Developer with a background in Mathematics and Computer Engineering. 
-  Specialized in Angular and TypeScript, cross-platform mobile development with Ionic and Capacitor,
-  and backend development with Java / Spring Boot and Node.js. Passionate about clean architecture,
-  maintainable code, and building high-quality web and mobile applications.
-</p>
+Full-stack engineer specialized in Angular and TypeScript, with backend experience in Go, Java / Spring Boot and Node.js, and cross-platform mobile development with Ionic and Capacitor. Focused on clean architecture, maintainable code and AI-assisted development.
 
-## 💻💼 Skills
+Currently at [Gamers.Online](https://gamers.online/).
 
-### Frontend
+Background in Computer Science and Mathematics.
 
-<div>
-  <img alt="Angular" src="https://img.shields.io/badge/Angular-E23237?style=for-the-badge&logo=angular&logoColor=E23237&labelColor=black" height="30">
-  <img alt="Typescript" src="https://img.shields.io/badge/Typescript-3178C6?style=for-the-badge&logo=typescript&logoColor=3178C6&labelColor=black" height="30">
-  <img alt="Javascript" src="https://img.shields.io/badge/Javascript-F3DF49?style=for-the-badge&logo=javascript&logoColor=F3DF49&labelColor=black" height="30">
-  <img alt="React" src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=61DAFB&labelColor=black" height="30">
-  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" height="30">
-  <img alt="Vue.js" src="https://img.shields.io/badge/Vue.js-4FC08D?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D&labelColor=black" height="30">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=1572B6&labelColor=black" height="30">
-  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=563D7C&labelColor=black" height="30">
-</div>
+### Stack
 
-### Mobile
-
-<div>
-  <img alt="Ionic" src="https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=3880FF&labelColor=black" height="30">
-  <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=119EFF&labelColor=black" height="30">
-  <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=7F52FF&labelColor=black" height="30">
-</div>
-
-### Backend
-
-<div>
-  <img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" height="30">
-  <img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=6DB33F&labelColor=black" height="30">
-  <img alt="Go" src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" height="30">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=339933&labelColor=black" height="30">
-  <img alt="Express" src="https://img.shields.io/badge/Express-grey?style=for-the-badge&logo=express&logoColor=white&labelColor=black" height="30">
-  <img alt="PHP" src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" height="30">
-  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" height="30">
-  <img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp&logoColor=white" height="30">
-</div>
-
-### Databases & Testing
-
-<div>
-  <img alt="SQL" src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" height="30">
-  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" height="30">
-  <img alt="Jest" src="https://img.shields.io/badge/Jest-C21325?style=for-the-badge&logo=jest&logoColor=white" height="30">
-  <img alt="Vitest" src="https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white" height="30">
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white" height="30">
-  <img alt="Cypress" src="https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white" height="30">
-</div>
-
-### Tools & Platforms
-
-<div>
-  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" height="30">
-  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" height="30">
-</div>
-
-
-
+<table>
+  <tbody>
+    <tr>
+      <td>Frontend</td>
+      <td>
+        <img alt="Angular" src="https://img.shields.io/badge/Angular-161b22?style=flat-square&logo=angular&logoColor=DD0031">
+        <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&logo=typescript&logoColor=3178C6">
+        <img alt="React" src="https://img.shields.io/badge/React-161b22?style=flat-square&logo=react&logoColor=61DAFB">
+        <img alt="Next.js" src="https://img.shields.io/badge/Next.js-161b22?style=flat-square&logo=nextdotjs&logoColor=white">
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Backend</td>
+      <td>
+        <img alt="Go" src="https://img.shields.io/badge/Go-161b22?style=flat-square&logo=go&logoColor=00ADD8">
+        <img alt="Java / Spring Boot" src="https://img.shields.io/badge/Java_/_Spring_Boot-161b22?style=flat-square&logo=springboot&logoColor=6DB33F">
+        <img alt="Node.js" src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&logo=nodedotjs&logoColor=5FA04E">
+        <img alt="MySQL" src="https://img.shields.io/badge/MySQL-161b22?style=flat-square&logo=mysql&logoColor=4479A1">
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Mobile</td>
+      <td>
+        <img alt="Ionic" src="https://img.shields.io/badge/Ionic-161b22?style=flat-square&logo=ionic&logoColor=3880FF">
+        <img alt="Capacitor" src="https://img.shields.io/badge/Capacitor-161b22?style=flat-square&logo=capacitor&logoColor=119EFF">
+        <img alt="Kotlin" src="https://img.shields.io/badge/Kotlin-161b22?style=flat-square&logo=kotlin&logoColor=7F52FF">
+      </td>
+    </tr>
+  </tbody>
+  <tbody>
+    <tr>
+      <td>Testing and tools</td>
+      <td>
+        <img alt="Jest" src="https://img.shields.io/badge/Jest-161b22?style=flat-square&logo=jest&logoColor=C21325">
+        <img alt="Vitest" src="https://img.shields.io/badge/Vitest-161b22?style=flat-square&logo=vitest&logoColor=6E9F18">
+        <img alt="Docker" src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=2496ED">
+      </td>
+    </tr>
+  </tbody>
+</table>
